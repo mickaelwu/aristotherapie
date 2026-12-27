@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mieux vivre avec Aristote</title>
+<meta name="description" content="Les 6 leçons d'Aristote pour être vraiment heureux, avec des mots de tous les jours.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1424">
+<link rel="canonical" href="https://mickaelwu.github.io/aristotherapie/">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Aristothérapie">
+<meta property="og:title" content="Apprends à être vraiment heureux."><meta property="og:description" content="Mieux vivre avec Aristote : 6 leçons, en mots simples. Même un enfant de 12 ans comprend tout.">
+<meta property="og:url" content="https://mickaelwu.github.io/aristotherapie/"><meta property="og:image" content="https://mickaelwu.github.io/aristotherapie/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Le livre Mieux vivre avec Aristote">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
+<link rel="preload" href="cormorant-garamond-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Cinzel;font-weight:700;src:url(cinzel-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cinzel;font-weight:900;src:url(cinzel-900.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";font-weight:700;src:url(cormorant-garamond-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Literata;font-weight:400;src:url(literata-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Literata;font-weight:700;src:url(literata-700.woff2) format("woff2");font-display:swap}
+</style>
+<style>
+/* DA Aristotherapie : nuit presque noire, marbre naturel, bleu acier */
+:root{color-scheme:dark;--noir:#070a12;--acier:#a8bed8;--or:#e4bd72;--marbre:#faf9f5;--doux:#cbd6e4;--bord:max(6vw,20px)}
+*{box-sizing:border-box;min-width:0;margin:0;font-variant-numeric:lining-nums!important}
+body{background:var(--noir);color:var(--marbre);font:400 17px/1.5 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(38px,4.6vw,64px);line-height:1}
+h2 span{display:inline-block}
+img{display:block;max-width:100%}
+.marque{font:900 clamp(20px,2.1vw,30px)/1 Cinzel,Georgia,serif;letter-spacing:.012em;color:var(--acier)}
+/* bloc d'achat, le meme en haut et en bas */
+.prix{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.prix strong{font:700 clamp(58px,6vw,78px)/.95 "Cormorant Garamond",Georgia,serif}
+.prix em{font-style:normal;font-weight:700;font-size:18px;line-height:1;background:var(--or);color:var(--noir);padding:9px 12px;border-radius:9px;white-space:nowrap}
+.prix span{color:var(--doux);white-space:nowrap}
+.chrono{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin:14px 0 18px}
+.chrono b{display:inline-flex;font:700 34px/1.1 Cinzel,Georgia,serif}
+.chrono i{font-style:normal;width:.72em;text-align:center}.chrono i.d{width:.36em}
+.acheter{display:flex;align-items:center;justify-content:center;min-height:62px;padding:12px 30px;border-radius:12px;background:var(--marbre);color:var(--noir);font-weight:700;font-size:20px;line-height:1.2;text-decoration:none;text-align:center;transition:background .2s,transform .2s}
+.acheter:hover{background:#dfe8f3;transform:translateY(-1px)}
+.acheter:focus-visible{outline:3px solid var(--acier);outline-offset:4px}
+.apres span{display:inline-block}
+.apres{margin-top:13px;color:var(--doux);font-size:15.5px;text-wrap:balance}
+.offre .plein,.normal .promo{display:none!important}
+@media(max-width:819px){
+ .prix,.chrono{justify-content:center}
+ .prix{gap:2px clamp(8px,2.8vw,14px)}.prix strong{font-size:clamp(46px,13.8vw,62px)}.prix em{font-size:clamp(14.5px,4.2vw,18px);padding:8px 10px}.prix span{font-size:clamp(14.5px,4.1vw,17px)}
+ .chrono{margin:8px 0 14px;gap:0 clamp(8px,2.8vw,14px);font-size:clamp(14.5px,4.2vw,18px)}.chrono b{font-size:clamp(27px,7.8vw,34px)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="offre">
+
+<style>
+.hero{position:relative;min-height:max(100vh,640px);min-height:max(100svh,640px);overflow:hidden;display:flex;flex-direction:column;padding:clamp(22px,3.4vw,46px) max(6vw,calc(50% - 720px)) clamp(26px,4vw,54px);background:linear-gradient(0deg,var(--noir),transparent 26%),url(grain.png) 0 0/96px,radial-gradient(58% 72% at 67% 42%,#1b2d4a 0,#121e33 40%,#0a111e 72%,var(--noir) 100%)}
+.livre{position:absolute;right:max(3vw,calc(50% - 690px));top:0;bottom:0;margin:auto 0;height:min(88svh,55vw,860px);aspect-ratio:var(--ra);animation:flotte 7s ease-in-out infinite alternate}
+.livre img,.livre canvas{position:absolute;inset:0;width:100%;height:100%}
+.livre img{animation:lumiere 1.5s ease-out both}
+.livre canvas{opacity:0}
+.livre.vif canvas{opacity:1}.livre.vif img{visibility:hidden}
+.livre::before{content:"";position:absolute;left:14%;right:6%;bottom:-5%;height:9%;background:radial-gradient(closest-side,rgba(0,0,0,.62),transparent);animation:ombre 7s ease-in-out infinite alternate}
+@keyframes flotte{from{transform:translateY(-7px)}to{transform:translateY(8px)}}
+@keyframes ombre{from{transform:scale(.9);opacity:.6}to{transform:none;opacity:1}}
+@keyframes lumiere{from{opacity:0;filter:brightness(.2)}}
+.hero .marque{position:relative}
+.hero .texte{position:relative;margin:auto 0;width:min(47%,690px)}
+.hero .achat{max-width:560px}
+.hero h1{font-size:clamp(46px,5.5vw,94px);line-height:.96;letter-spacing:-.01em}
+.hero .sous{margin:20px 0 26px;font-size:clamp(17px,1.4vw,20px);color:var(--doux);max-width:27em;text-wrap:pretty}
+@media(max-width:819px){
+ .hero{--b:clamp(140px,calc(100vh - 510px),min(600px,112vw));min-height:100vh;min-height:100svh;padding:18px var(--bord) 22px;text-align:center;background:linear-gradient(0deg,var(--noir),transparent 40%),url(grain.png) 0 0/96px,radial-gradient(120% 44% at 50% 22%,#1b2d4a 0,#111c30 48%,#0a111e 78%,var(--noir) 100%)}
+ .livre{position:relative;right:auto;height:var(--b);margin:10px auto 12px}
+ .hero .achat{max-width:none}
+ .hero .texte{width:auto;max-width:520px;margin:0 auto;padding-bottom:0}
+ .hero h1{font-size:clamp(37px,10.9vw,62px)}
+ .hero .sous{margin:10px auto 12px;font-size:clamp(15px,4.2vw,18px);line-height:1.4}
+}
+@supports(height:1svh){@media(max-width:819px){.hero{--b:clamp(140px,calc(100svh - 428px),470px)}}@media(min-width:600px) and (max-width:819px){.hero{--b:clamp(200px,calc(100svh - 500px),620px)}}}
+</style>
+<header class="hero">
+  <p class="marque">ARISTOTHÉRAPIE</p>
+  <div class="livre" style="--ra:963/1512">
+    <img src="livre.webp" width="963" height="1512" fetchpriority="high" alt="Le livre Mieux vivre avec Aristote. Sur la couverture, six planètes dorées sont alignées au-dessus de la tête d'Aristote.">
+    <canvas aria-hidden="true"></canvas>
+  </div>
+  <div class="texte">
+    <h1>Apprends à être vraiment heureux.</h1>
+    <p class="sous">Les 6 leçons d’Aristote, en mots simples.<br>Même un enfant de 12&nbsp;ans comprend tout.</p>
+    <div class="achat">
+      <p class="prix promo"><strong>12&nbsp;€</strong><em>−70&nbsp;%</em><span>40&nbsp;€ après le chrono</span></p>
+      <p class="prix plein"><strong>40&nbsp;€</strong></p>
+      <p class="chrono promo"><span>Offre du Nouvel An, fin dans</span><b role="timer" class="t"></b></p>
+      <p class="chrono plein">L’offre du Nouvel An est terminée.</p>
+      <a class="acheter promo" data-lien="promo">Je le veux à 12&nbsp;€</a>
+      <a class="acheter plein" data-lien="plein">Je le veux à 40&nbsp;€</a>
+      <p class="apres"><span>PDF de 94&nbsp;pages.</span> <span>Tu le reçois juste après le paiement.</span></p>
+    </div>
+  </div>
+</header>
+
+<style>
+.lecons{padding:clamp(56px,8vw,120px) max(5vw,14px) clamp(20px,3vw,48px)}
+.lecons h2{text-align:center;margin-bottom:clamp(28px,4.4vw,60px)}
+.lecons ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,3vw,44px) clamp(10px,1.8vw,26px);max-width:1120px;margin:auto}
+.lecons img{width:100%;height:auto;border-radius:clamp(8px,1vw,14px) clamp(8px,1vw,14px) 0 0}
+.lecons h3 span{white-space:nowrap}
+.lecons h3{position:relative;margin-top:-19%;padding:0 6%;text-align:center;font-size:clamp(21px,2.5vw,34px);line-height:1.05}
+@media(max-width:699px){.lecons ul{grid-template-columns:1fr 1fr}.lecons h3{font-size:clamp(19px,5.5vw,34px);padding:0}}
+</style>
+<section class="lecons">
+  <h2><span>6 questions.</span> <span>6 réponses claires.</span></h2>
+  <ul>
+    <li><img src="q1.webp" width="720" height="936" loading="lazy" alt="Statue grecque d'un archer qui vise"><h3>Pourquoi <span>fais-tu</span> tout&nbsp;ça&nbsp;?</h3></li>
+    <li><img src="q2.webp" width="720" height="936" loading="lazy" alt="Statue d'Apollon qui joue de la musique"><h3><span>Est-ce</span> qu’on peut&nbsp;changer&nbsp;?</h3></li>
+    <li><img src="q3.webp" width="720" height="936" loading="lazy" alt="Tête en marbre d'un athlète vainqueur"><h3>Comment trouver la&nbsp;bonne&nbsp;dose&nbsp;?</h3></li>
+    <li><img src="q4.webp" width="720" height="936" loading="lazy" alt="Buste de Périclès, casque relevé"><h3>Comment bien&nbsp;décider&nbsp;?</h3></li>
+    <li><img src="q5.webp" width="720" height="936" loading="lazy" alt="Deux hommes en marbre qui se serrent la main"><h3>Qui sont tes vrais&nbsp;amis&nbsp;?</h3></li>
+    <li><img src="q6.webp" width="720" height="936" loading="lazy" alt="Statue d'une muse accoudée, qui rêve"><h3>Que <span>fais-tu</span> juste pour la&nbsp;joie&nbsp;?</h3></li>
+  </ul>
+</section>
+
+<style>
+.fin{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(34px,6vw,92px);align-items:center;max-width:1240px;margin:auto;padding:clamp(56px,8vw,120px) var(--bord)}
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,22px)}
+.pages img{width:100%;height:auto;border-radius:8px}
+.fin h2{margin-bottom:24px}.fin h2 span{display:block}
+footer{padding:14px var(--bord) 46px;text-align:center;color:#93a4ba;font-size:clamp(13.5px,3.6vw,14.5px);text-wrap:balance}
+footer span{display:inline-block}footer p+p+p{margin-top:4px}
+footer .marque{font-size:18px;margin-bottom:12px}
+@media(max-width:819px){.fin{grid-template-columns:1fr;text-align:center;max-width:560px}.fin h2{margin-bottom:14px}}
+</style>
+<section class="fin">
+  <div class="pages">
+    <img src="page8.webp" width="816" height="1155" loading="lazy" alt="Une vraie page du livre : pourquoi je mets mon réveil, jusqu'à pour être heureux">
+    <img src="page40.webp" width="816" height="1155" loading="lazy" alt="Une vraie page du livre : la bonne dose est le sommet d'une montagne">
+  </div>
+  <div>
+    <h2><span>Tu lis.</span> <span>Tu comprends.</span> <span>Tu essaies.</span></h2>
+    <div class="achat">
+      <p class="prix promo"><strong>12&nbsp;€</strong><em>−70&nbsp;%</em><span>40&nbsp;€ après le chrono</span></p>
+      <p class="prix plein"><strong>40&nbsp;€</strong></p>
+      <p class="chrono promo"><span>Il te reste</span><b role="timer" class="t"></b></p>
+      <p class="chrono plein">L’offre du Nouvel An est terminée.</p>
+      <a class="acheter promo" data-lien="promo">Je le veux à 12&nbsp;€</a>
+      <a class="acheter plein" data-lien="plein">Je le veux à 40&nbsp;€</a>
+      <p class="apres">Paiement sécurisé par carte bancaire.</p>
+    </div>
+  </div>
+</section>
+<footer>
+  <p class="marque">ARISTOTHÉRAPIE</p>
+  <p>Ce livre aide à réfléchir. Il ne remplace pas un médecin.</p>
+</footer>
+
+<script>
+{
+  // ---------- les seuls reglages a toucher ----------
+  const LIENS = { promo: '', plein: '' };                              // liens de paiement : 12 € puis 40 €
+  const DUREE = 56 * 60 * 1000;                                        // 56 minutes, a partir de la premiere ouverture
+  const FIN_OFFRE = Date.parse('2027-01-01T23:59:59+01:00');           // apres le 1er janvier, tout le monde est a 40 €
+
+  document.querySelectorAll('[data-lien]').forEach(a => {
+    const lien = LIENS[a.dataset.lien];
+    if (lien) { a.href = lien; a.target = '_blank'; a.rel = 'noopener'; return }
+    // pas encore de lien de paiement : on le dit, on n'envoie personne sur une page morte
+    a.href = '#';
+    a.onclick = e => { e.preventDefault(); a.parentElement.querySelector('.apres').textContent = 'Le paiement ouvre très bientôt.' };
+  });
+  // le chrono garde son heure de depart : recharger la page ne le relance pas
+  let debut = Date.now();
+  try {
+    const vu = Number(localStorage.getItem('aristo-chrono-v3'));
+    if (vu > 0 && vu <= debut) debut = vu; else localStorage.setItem('aristo-chrono-v3', debut);
+  } catch (e) {}
+  const fin = Math.min(debut + DUREE, FIN_OFFRE);
+  const zones = document.querySelectorAll('.t');
+  let tic;
+  const affiche = () => {
+    const s = Math.max(0, Math.ceil((fin - Date.now()) / 1000));
+    if (!s) { document.body.className = 'normal'; clearInterval(tic); return }
+    const txt = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    zones.forEach(z => z.innerHTML = [...txt].map(c => `<i${c === ':' ? ' class="d"' : ''}>${c}</i>`).join(''));
+  };
+  tic = setInterval(affiche, 250);
+  affiche();
+}
+</script>
+<script>
+{
+  // livre en 3D : 8 vues calculees d'avance, fondues entre elles. Tant qu'elles ne sont pas la, l'image fixe reste en place
+  const BORDS = [[0.0643, 0.8578], [0.0541, 0.8708], [0.0444, 0.8833], [0.0351, 0.8952], [0.0263, 0.9065], [0.018, 0.9172], [0.0103, 0.9274], [0.003, 0.9369]];                                  // bords gauche et droit de la couverture sur chaque vue
+  const N = 8, REPOS = 4, zone = document.querySelector('.livre'), toile = zone.querySelector('canvas'), c = toile.getContext('2d');
+  let vues = [], pos = REPOS, souris = null, visible = true, tour = 0, avant = 0;
+  // on etire legerement chaque vue pour que les deux couvertures se superposent pile pendant le fondu
+  const pose = (k, g, d) => {
+    const e = (d - g) / (BORDS[k][1] - BORDS[k][0]);
+    c.drawImage(vues[k], (g - BORDS[k][0] * e) * toile.width, 0, toile.width * e, toile.height);
+  };
+  const dessine = p => {
+    const i = Math.min(N - 2, Math.floor(p)), f = p - i, m = q => BORDS[i][q] + (BORDS[i + 1][q] - BORDS[i][q]) * f;
+    c.globalCompositeOperation = 'copy'; c.globalAlpha = 1 - f; pose(i, m(0), m(1));
+    c.globalCompositeOperation = 'lighter'; c.globalAlpha = f; pose(i + 1, m(0), m(1));
+  };
+  const tourne = t => {
+    if (!visible) { avant = 0; return }
+    const dt = avant ? Math.min(50, t - avant) : 16; avant = t; tour += dt / 1700;
+    const but = souris === null ? 3.5 + 3.2 * Math.sin(tour + .157) : souris * (N - 1);
+    pos += (but - pos) * (1 - Math.exp(-dt / 320));
+    dessine(Math.max(0, Math.min(N - 1, pos)));
+    requestAnimationFrame(tourne);
+  };
+  const lance = async () => {
+    const nom = innerWidth < 820 ? 'm' : 'v';
+    vues = await Promise.all([...Array(N).keys()].map(async i => { const o = new Image; o.src = nom + i + '.webp'; await o.decode(); return o }));
+    toile.width = vues[0].naturalWidth; toile.height = vues[0].naturalHeight;
+    dessine(REPOS); zone.classList.add('vif');
+    new IntersectionObserver(([e]) => { const etait = visible; visible = e.isIntersecting; if (visible && !etait) requestAnimationFrame(tourne) }).observe(zone);
+    requestAnimationFrame(tourne);
+    if (matchMedia('(hover:hover)').matches) {
+      addEventListener('pointermove', e => { souris = e.clientX / innerWidth }, { passive: true });
+      document.documentElement.addEventListener('pointerleave', () => { souris = null });
+    }
+  };
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches) addEventListener('load', () => setTimeout(() => lance().catch(() => {}), 900));
+}
+</script>
+</body>
+</html>
